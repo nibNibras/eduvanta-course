@@ -1,0 +1,5 @@
+<form action="{{ route('courses.store') }}" method="POST" enctype="multipart/form-data"> @csrf <div class="mb-3"> <label>Course Title</label> <input type="text" name="title" class="form-control"> </div> <div class="mb-3"> <label>Description</label> <textarea name="description" class="form-control"></textarea> </div> <div class="mb-3"> <label>Thumbnail</label> <input type="file" name="image" class="form-control"> </div> <div class="mb-3"> <label>Duration</label> <input type="text" name="duration" class="form-control" placeholder="ex: 6 hours"> </div> <div class="mb-3"> <label>Level</label> <select name="level" class="form-control"> <option value="Beginner">Beginner</option> <option value="Intermediate">Intermediate</option> <option value="Advanced">Advanced</option> </select> </div>
+
+<button class="btn btn-primary">Create Course</button>
+
+</form>
