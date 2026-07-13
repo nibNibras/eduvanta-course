@@ -17,14 +17,14 @@ class DashboardController extends Controller
     public function index()
     {
         $totalUsers = User::count();
-        // $totalCourses = Course::count();
-        // $totalLessons = Lesson::count();
+        $totalCourses = Course::count();
+        $totalLessons = Lesson::count();
         $users = User::latest()->take(5)->get();
 
         return view('admin.dashboard', compact(
             'totalUsers',
-            // 'totalCourses',
-            // 'totalLessons'
+            'totalCourses',
+            'totalLessons',
             'users'
         ));
 
@@ -38,11 +38,10 @@ class DashboardController extends Controller
 
     public function users()
     {
-    $users = User::latest()->paginate();
-    $totalUsers = User::count();
+        $users = User::latest()->paginate();
+        $totalUsers = User::count();
 
-    return view('admin.users', compact('users','totalUsers'));
-
+        return view('admin.users', compact('users','totalUsers'));
     }
 
     

@@ -1,3 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #F3F4F6;
+    user-select: none;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+section {
+    padding: 1rem 6%;
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    padding: 1rem 3%;
+    border-bottom: #1E3A8A 0.5px solid;
+    background: #F3F4F6;
+}
+
+header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .navbar .navbar-right {
+    /* display: flex; */
+    gap: 1rem;
+}
+
+button {
+    font-family: inherit;
+}
+
+.btn-login {
+    padding: 0.5rem 3.5rem;
+    background: #1E3A8A;
+    border-radius: 10px;
+    color: #F3F4F6;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-regist {
+    padding: 0.5rem 3.5rem;
+    border-radius: 10px;
+    color: #1E3A8A;
+    border: #1E3A8A 2px solid;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    padding: 0.5rem 4%;
+    background: #1E3A8A;
+    border-radius: 10px;
+    color: #F3F4F6;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-secondary {
+    padding: 0.5rem 4rem;
+    border-radius: 10px;
+    color: #F3F4F6;
+    border: #1E3A8A 2px solid;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.hero {
+    /* display: flex; */
+    align-items: center;
+    min-height: 100vh;
+    color: #1E3A8A;
+    /* gap: 2rem; */
+    /* padding-top: 120px; */
+}
+
+.herowin {
+    /* display: flex; */
+    align-items: center;
+    min-height: 100vh;
+    color: #1E3A8A;
+    /* gap: 2rem; */
+    padding-top: 120px;
+}
+
+/* .hero .hero-content .hero-text button {
+    margin-top: 1rem;
+} */
+
+/* .hero .hero-content .hero-image img {
+    border-radius: 30px;
+} */
+
+.popular-courses {
+    align-items: center;
+    min-height: 100vh;
+    color: #1E3A8A;
+    /* background: green; */
+}
+
+
+.first {
+    align-items: center;
+    min-height: 100vh;
+    color: #1E3A8A;
+    gap: 2rem;
+    padding-top: 120px;
+}
+
+
+
+
+
+
+
+
+
+
 /* .navbar-n {
     display: flex;
     justify-content: space-between;

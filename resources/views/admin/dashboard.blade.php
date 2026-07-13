@@ -26,14 +26,14 @@
             <div style="width: 20rem">
                 <div class="p-4 rounded-4 shadow-sm" style="border: 3px solid #1E3A8A; border-radius: 1rem; color: #1E3A8A;">
                     <div><strong>Current Courses</strong></div>
-                    <h2 class="fw-bold" style="color: #14B8A6; text-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.075);"><strong>10</strong></h2>
+                    <h2 class="fw-bold" style="color: #14B8A6; text-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.075);"><strong>{{ $totalCourses }}</strong></h2>
                     <small class="text-muted">Increased from last month</small>
                 </div>
             </div>
             <div style="width: 20rem">
                 <div class="p-4 rounded-4 shadow-sm" style="border: 3px solid #1E3A8A; border-radius: 1rem; color: #1E3A8A;">
                     <div><strong>Current Lessons</strong></div>
-                    <h2 class="fw-bold" style="color: #14B8A6; text-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.075);"><strong>10</strong></h2>
+                    <h2 class="fw-bold" style="color: #14B8A6; text-shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, 0.075);"><strong>{{ $totalLessons }}</strong></h2>
                     <small class="text-muted">Increased from last month</small>
                 </div>
             </div>

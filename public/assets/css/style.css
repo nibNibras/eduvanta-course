@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     background: #F3F4F6;
+    user-select: none;
 }
 
 html {
@@ -81,6 +82,10 @@ button {
     border: #1E3A8A 2px solid;
     font-weight: 600;
     font-size: 1rem;
+}
+
+.hero {
+    padding-top: 0;
 }
 
 .hero, .hero-content {

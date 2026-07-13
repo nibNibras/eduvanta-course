@@ -16,7 +16,7 @@
                 <form method="GET" action="{{ route('users') }}" class="p-3 rounded-4" >
                     <div class="input-group">
                         <input type="text" name="search" value="{{ request('search') }}" class="form-control" placeholder="Search name or email" style="border: 1.5px solid #1e3b8a86; border-radius: 0.25rem; color: #1E3A8A;">
-                        <button class="btn btn-primary" style="margin-left: 1rem; background: #1E3A8A">
+                        <button class="btn btn-primary" style="margin-left: 1rem; background: #1E3A8A; padding: 0.5rem 1rem; border-radius: 2rem;">
                             <i class="bi bi-search"></i>
                         </button>
                     </div>

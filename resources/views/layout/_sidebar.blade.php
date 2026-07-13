@@ -78,7 +78,7 @@
     <a href="/dashboard" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
       <svg class="bi pe-none me-2" width="30" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg>
         {{-- <span class="fs-4"><img src="assets/images/eduvanta-favicon.png" alt="Eduvanta Logo" style="max-width: 50px;"> Eduvanta</span> --}}
-        <span class="fs-4"><img src="assets/images/eduvanta-logo-white.png" alt="Eduvanta Logo" style="justify-content: center; display: flex; max-width: 10rem; padding-top: 1rem; padding-bottom: 1rem; border-bottom: 1px solid"></span>
+        <span class="fs-4"><img src="{{ asset('assets/images/eduvanta-logo-white.png') }}" alt="Eduvanta Logo" style="justify-content: center; display: flex; max-width: 10rem; padding-top: 1rem; padding-bottom: 1rem; border-bottom: 1px solid"></span>
     </a> <hr> 
     <div>   
       <ul class="nav nav-pills flex-column mb-auto" style="gap: 1.5rem;">
@@ -95,7 +95,7 @@
           </a>
         </li>
         <li style="justify-content: center; display: flex; width: 100%; text-wrap-mode: nowrap;">
-          <a href="{{ route('courses') }}" class="nav-link d-flex justify-content-center w-100 text-nowrap rounded-pill {{ request()->is('courses') ? 'bg-info text-white' : 'text-white' }}">
+          <a href="{{ route('admin.courses') }}" class="nav-link d-flex justify-content-center w-100 text-nowrap rounded-pill {{ request()->is('admin/courses*') ? 'bg-info text-white' : 'text-white' }}">
             @include("icons.courses")
             Courses
           </a>
@@ -108,7 +108,7 @@
     </div>
     <div class="dropup mt-auto text-center" bis_skin_checked="1">
         <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" style="justify-content: space-around;">
-          <img src="assets/images/admin-pfp.avif" alt="" width="32" height="32" class="rounded-circle me-2">
+          <img src="{{ asset('assets/images/admin-pfp.avif') }}" alt="" width="32" height="32" class="rounded-circle me-2">
           <strong>{{ Auth::user()->name }}</strong>
         </a>
         <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end text-small shadow" style="justify-items: center;">

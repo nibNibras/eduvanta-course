@@ -14,4 +14,14 @@ class Course extends Model
         'level',
         'lessons_count'
     ];
+
+    public function lessons()
+    {
+        return $this->hasMany(Lesson::class)->orderBy('order');;
+    }
+
+    public function enrollments()
+    {
+        return $this->hasMany(Enrollment::class);
+    }
 }

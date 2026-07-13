@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('lessons', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('course_id')->constrained()->cascadeOnDelete();
+            $table->string('title');
+            $table->integer('order')->default(1);
+            $table->text('content')->nullable();
             $table->timestamps();
         });
     }
